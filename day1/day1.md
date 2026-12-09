@@ -42,6 +42,19 @@ Discards changes in the working directory.
 
 ### 4. git rm --cached
 Removes files from the staging area.
+## Git Workflow Diagram
+
+```text
+Working Directory
+        |
+        v
+Staging Area
+        |
+        v
+Local Repository
+        |
+        v
+Remote Repository
 
 ### 5. git log
 Displays commit history.
